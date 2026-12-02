@@ -1,0 +1,1379 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sinau Matematika - Rangkuman & Prediksi Soal ASAS Kelas 7 (2026/2027)</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        mono: ['"JetBrains Mono"', 'monospace'],
+                    },
+                    colors: {
+                        langit: {
+                            50: '#F0F9FF',
+                            100: '#E0F2FE',
+                            200: '#BAE6FD',
+                            400: '#38BDF8',
+                            500: '#0EA5E9',
+                            600: '#0284C7',
+                            700: '#0369A1',
+                        },
+                        matahari: {
+                            50: '#FFFBEB',
+                            100: '#FEF3C7',
+                            400: '#FBBF24',
+                            500: '#F59E0B',
+                            600: '#D97706',
+                        },
+                        emerald: {
+                            50: '#ECFDF5',
+                            100: '#D1FAE5',
+                            500: '#10B981',
+                            600: '#059669',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #F8FAFC;
+            color: #0F172A;
+            overflow-x: hidden;
+        }
+        /* Pola Kertas Berpetak / Milimeter Blok Halus */
+        .bg-math-grid {
+            background-size: 28px 28px;
+            background-image: 
+                linear-gradient(to right, rgba(2, 132, 199, 0.06) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(2, 132, 199, 0.06) 1px, transparent 1px);
+        }
+        .bg-math-dots {
+            background-image: radial-gradient(rgba(14, 165, 233, 0.16) 1.5px, transparent 1.5px);
+            background-size: 20px 20px;
+        }
+        .card-elevated {
+            box-shadow: 0 4px 24px -4px rgba(2, 132, 199, 0.08), 0 2px 8px -2px rgba(15, 23, 42, 0.04);
+        }
+        /* Animasi Mengambang Ornamen Matematika */
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-7px) rotate(4deg); }
+        }
+        @keyframes floatReverse {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(6px) rotate(-4deg); }
+        }
+        .animate-float {
+            animation: floatSlow 4.5s ease-in-out infinite;
+        }
+        .animate-float-rev {
+            animation: floatReverse 5s ease-in-out infinite;
+        }
+        /* Pecahan HTML Rapi */
+        .frac {
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            vertical-align: middle;
+            margin: 0 3px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.88em;
+            line-height: 1.1;
+        }
+        .frac > span:first-child {
+            border-bottom: 1.5px solid currentColor;
+            padding: 0 3px 1px;
+        }
+        .frac > span:last-child {
+            padding: 1px 3px 0;
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #F8FAFC;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #BAE6FD;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #38BDF8;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 bg-math-grid min-h-screen flex flex-col">
+
+    <!-- Top Sticky Header -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-sky-200/80 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+            <!-- Brand / Logo dengan Simbol Geometri & Pi -->
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-gradient-to-br from-sky-500 to-blue-600 flex items-center justify-center text-white shadow-md shadow-sky-500/20 shrink-0 relative">
+                    <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polygon points="12 3 21 19 3 19" fill="currentColor" fill-opacity="0.18"/>
+                        <circle cx="12" cy="14" r="3" stroke="#FBBF24" stroke-width="2"/>
+                    </svg>
+                </div>
+                <div>
+                    <div class="flex items-center gap-2">
+                        <h1 class="font-extrabold text-base sm:text-lg text-slate-800 tracking-tight leading-tight">Sinau Matematika</h1>
+                        <span class="hidden sm:inline-block px-2.5 py-0.5 text-[11px] font-bold bg-sky-100 text-sky-800 rounded-full border border-sky-200">Kelas VII SMP</span>
+                    </div>
+                    <p class="text-xs text-slate-500 font-medium">Persiapan ASAS Gasal • TP 2026/2027</p>
+                </div>
+            </div>
+
+            <!-- Timer & Support Button -->
+            <div class="flex items-center gap-2 sm:gap-3">
+                <!-- Mini Timer Widget -->
+                <div class="flex items-center gap-1.5 bg-sky-50 border border-sky-200 px-2.5 py-1.5 rounded-full text-xs font-mono font-bold text-sky-800" title="Timer Simulasi Ujian 90 Menit">
+                    <i data-lucide="timer" class="w-3.5 h-3.5 text-sky-600"></i>
+                    <span id="timer-display">90:00</span>
+                    <button id="btn-timer-toggle" onclick="toggleTimer()" class="ml-1 px-1.5 py-0.5 rounded-full bg-sky-600 text-white text-[10px] font-sans font-bold hover:bg-sky-700 transition">
+                        Mulai
+                    </button>
+                    <button onclick="resetTimer()" class="p-0.5 text-slate-400 hover:text-sky-700 transition" title="Reset Timer">
+                        <i data-lucide="rotate-ccw" class="w-3 h-3"></i>
+                    </button>
+                </div>
+
+                <!-- Tombol Dukungan Kreator -->
+                <a href="https://sociabuzz.com/nipp21" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1.5 px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-full text-xs sm:text-sm font-bold bg-gradient-to-r from-amber-400 to-orange-500 text-white shadow-sm hover:shadow-md hover:scale-105 transition-all duration-200">
+                    <span>☕</span>
+                    <span class="hidden xs:inline sm:inline">Dukung Kreator</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Banner dengan Dekorasi Matematika -->
+    <section class="relative overflow-hidden bg-white border-b border-sky-100 bg-math-dots">
+        <!-- Ornamen Geometris Melayang -->
+        <div class="hidden lg:block pointer-events-none select-none">
+            <div class="absolute top-6 left-8 text-sky-300/60 font-mono text-3xl font-extrabold animate-float">π ≈ 3,14</div>
+            <div class="absolute bottom-6 left-16 text-amber-400/60 font-mono text-2xl font-extrabold animate-float-rev">∑ (a + b)</div>
+            <div class="absolute top-8 right-12 text-emerald-400/50 font-mono text-2xl font-extrabold animate-float-rev">± × ÷ =</div>
+            <!-- SVG Segitiga & Kubus Halus -->
+            <svg class="w-16 h-16 text-sky-200/70 absolute bottom-4 right-1/3 animate-float" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="14" y="20" width="26" height="26" rx="3"/>
+                <path d="M14 20L24 10H50V36L40 46"/>
+                <path d="M40 20L50 10"/>
+            </svg>
+        </div>
+
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-7 sm:py-10 relative z-10">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="text-center md:text-left max-w-2xl">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-bold mb-3">
+                        <i data-lucide="calculator" class="w-3.5 h-3.5 text-emerald-600"></i>
+                        <span>Siap Hadapi Ujian Matematika Besok Pagi!</span>
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 leading-tight mb-3">
+                        Rangkuman Materi & Prediksi <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-600 to-blue-600">35 Soal ASAS Matematika</span>
+                    </h2>
+                    <p class="text-sm sm:text-base text-slate-600 leading-relaxed mb-5">
+                        Disusun lengkap berdasarkan <strong>Kisi-Kisi ASAS Gasal SMP Kelas 7 TP 2026/2027</strong>. Pelajari rumus inti, trik soal HOTS, dan kerjakan simulasi 35 soal interaktif beserta pembahasan langkah demi langkah.
+                    </p>
+
+                    <!-- Main Navigation Tabs (3 Tab Utama) -->
+                    <div class="inline-flex flex-wrap sm:flex-nowrap p-1.5 bg-sky-100/80 rounded-2xl border border-sky-200/80 shadow-inner w-full sm:w-auto gap-1">
+                        <button id="btn-tab-rangkuman" onclick="switchMainTab('rangkuman')"
+                                class="flex-1 sm:flex-none flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all duration-200 bg-white text-sky-700 shadow-sm">
+                            <i data-lucide="book-open-check" class="w-4 h-4"></i>
+                            <span>1. Rangkuman Materi</span>
+                        </button>
+                        <button id="btn-tab-soal" onclick="switchMainTab('soal')"
+                                class="flex-1 sm:flex-none flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all duration-200 text-slate-600 hover:text-sky-700">
+                            <i data-lucide="pen-tool" class="w-4 h-4"></i>
+                            <span>2. Latihan 35 Soal</span>
+                        </button>
+                        <button id="btn-tab-pembahasan" onclick="switchMainTab('pembahasan')"
+                                class="flex-1 sm:flex-none flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all duration-200 text-slate-600 hover:text-sky-700">
+                            <i data-lucide="key-round" class="w-4 h-4"></i>
+                            <span>3. Pembahasan & Kunci</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Kartu Ringkasan Distribusi Soal -->
+                <div class="w-full md:w-auto flex justify-center">
+                    <div class="bg-gradient-to-br from-white via-sky-50/70 to-amber-50/50 border-2 border-sky-200 rounded-3xl p-5 card-elevated max-w-xs w-full relative animate-float">
+                        <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-sky-600 text-white text-[10px] font-extrabold uppercase tracking-wider px-3 py-0.5 rounded-full shadow">
+                            Struktur Kisi-Kisi
+                        </div>
+                        <div class="space-y-2.5 mt-1 text-xs">
+                            <div class="flex items-center justify-between p-2 rounded-xl bg-white border border-sky-100">
+                                <span class="font-bold text-slate-700">A. Pilihan Ganda</span>
+                                <span class="px-2 py-0.5 rounded-lg bg-sky-100 text-sky-800 font-mono font-bold">No. 1–20</span>
+                            </div>
+                            <div class="flex items-center justify-between p-2 rounded-xl bg-white border border-amber-100">
+                                <span class="font-bold text-slate-700">B. Menjodohkan</span>
+                                <span class="px-2 py-0.5 rounded-lg bg-amber-100 text-amber-800 font-mono font-bold">No. 21–30</span>
+                            </div>
+                            <div class="flex items-center justify-between p-2 rounded-xl bg-white border border-emerald-100">
+                                <span class="font-bold text-slate-700">C. Uraian & HOTS</span>
+                                <span class="px-2 py-0.5 rounded-lg bg-emerald-100 text-emerald-800 font-mono font-bold">No. 31–35</span>
+                            </div>
+                        </div>
+                        <div class="mt-3 pt-2.5 border-t border-sky-200/60 flex justify-around text-xs font-bold text-slate-600">
+                            <span>⏱️ 90 Menit</span>
+                            <span>•</span>
+                            <span class="text-sky-700">Total 35 Soal</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAIN CONTENT CONTAINER -->
+    <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8">
+
+        <!-- ========================================================= -->
+        <!-- TAB 1: RANGKUMAN MATERI LENGKAP (4 BAB KISI-KISI)          -->
+        <!-- ========================================================= -->
+        <div id="view-rangkuman" class="space-y-6">
+            
+            <!-- Filter Bab Materi -->
+            <div class="bg-white p-3.5 rounded-2xl border border-sky-200/80 card-elevated flex flex-wrap items-center gap-2">
+                <span class="text-xs font-bold text-slate-500 uppercase tracking-wider mr-1 flex items-center gap-1">
+                    <i data-lucide="filter" class="w-3.5 h-3.5 text-sky-600"></i> Pilih Topik:
+                </span>
+                <button onclick="filterMateri('all', this)" class="materi-filter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-sky-600 text-white shadow-sm transition">Semua Bab (4)</button>
+                <button onclick="filterMateri('bab1', this)" class="materi-filter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-sky-50 text-sky-800 hover:bg-sky-100 transition">1. Bilangan Bulat</button>
+                <button onclick="filterMateri('bab2', this)" class="materi-filter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-sky-50 text-sky-800 hover:bg-sky-100 transition">2. FPB & KPK</button>
+                <button onclick="filterMateri('bab3', this)" class="materi-filter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-sky-50 text-sky-800 hover:bg-sky-100 transition">3. Bilangan Rasional</button>
+                <button onclick="filterMateri('bab4', this)" class="materi-filter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-sky-50 text-sky-800 hover:bg-sky-100 transition">4. Rasio, Skala & Laju</button>
+            </div>
+
+            <!-- BAB 1: BILANGAN BULAT -->
+            <article data-bab="bab1" class="materi-card bg-white rounded-3xl border border-sky-200/80 card-elevated overflow-hidden">
+                <div class="bg-gradient-to-r from-sky-50 via-blue-50/70 to-white px-5 sm:px-7 py-4 border-b border-sky-200/70 flex items-center justify-between">
+                    <div class="flex items-center gap-3">
+                        <span class="w-9 h-9 rounded-xl bg-sky-600 text-white font-mono font-extrabold flex items-center justify-center shadow-sm">01</span>
+                        <div>
+                            <h3 class="font-extrabold text-base sm:text-lg text-slate-800">Bilangan Bulat & Operasi Hitungnya</h3>
+                            <p class="text-xs text-slate-500">Kisi-kisi Soal No. 1, 2, 3, 4, 5, 21, 22</p>
+                        </div>
+                    </div>
+                    <span class="hidden sm:inline-block px-3 py-1 bg-sky-100 rounded-full text-xs font-bold text-sky-800">± Garis Bilangan</span>
+                </div>
+                <div class="p-5 sm:p-7 space-y-5 text-sm text-slate-700 leading-relaxed">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <!-- Posisi & Ketidaksamaan -->
+                        <div class="bg-slate-50 p-4 rounded-2xl border border-sky-100">
+                            <h4 class="font-bold text-slate-900 mb-2 flex items-center gap-2">
+                                <span class="w-2.5 h-2.5 rounded-full bg-sky-500"></span> Posisi, Selisih & Tanda Ketidaksamaan
+                            </h4>
+                            <ul class="space-y-1.5 text-xs sm:text-sm">
+                                <li><strong>Bilangan Positif (+):</strong> Di atas permukaan laut (mdpl), suhu di atas 0°C, untung, maju.</li>
+                                <li><strong>Bilangan Negatif (-):</strong> Di bawah permukaan laut (kedalaman), suhu di bawah 0°C, rugi, mundur.</li>
+                                <li><strong>Rumus Selisih (Jarak Posisi):</strong><br>
+                                    <code class="px-2 py-0.5 bg-white rounded border border-sky-200 font-mono text-sky-800 font-bold">Selisih = Nilai Tertinggi − Nilai Terendah</code>
+                                    <br><span class="text-xs text-slate-500">Contoh: Puncak +2.500 m dan kapal selam −400 m → Selisih = 2.500 − (−400) = 2.900 m.</span>
+                                </li>
+                                <li><strong>Tanda Ketidaksamaan (<code class="font-mono font-bold">&lt;, &gt;, =</code>):</strong> Semakin ke kiri pada garis bilangan, nilainya semakin kecil. Contoh: <code class="font-mono font-bold text-rose-600">−15 &lt; −4</code> dan <code class="font-mono font-bold text-emerald-600">−2 &gt; −10</code>.</li>
+                            </ul>
+                        </div>
+
+                        <!-- Aturan Operasi & Kabataku -->
+                        <div class="bg-amber-50/60 p-4 rounded-2xl border border-amber-200/80">
+                            <h4 class="font-bold text-slate-900 mb-2 flex items-center gap-2">
+                                <span class="w-2.5 h-2.5 rounded-full bg-amber-500"></span> Aturan Perkalian/Pembagian & KABATAKU
+                            </h4>
+                            <div class="grid grid-cols-2 gap-2 text-xs font-mono mb-3">
+                                <div class="p-2 bg-white rounded-xl border border-amber-200 text-center">
+                                    <span class="text-emerald-600 font-bold">(+) × (+) = (+)</span><br>
+                                    <span class="text-emerald-600 font-bold">(−) × (−) = (+)</span>
+                                    <p class="font-sans text-[11px] text-slate-500 mt-0.5">Tanda SAMA → Positif</p>
+                                </div>
+                                <div class="p-2 bg-white rounded-xl border border-amber-200 text-center">
+                                    <span class="text-rose-600 font-bold">(+) × (−) = (−)</span><br>
+                                    <span class="text-rose-600 font-bold">(−) × (+) = (−)</span>
+                                    <p class="font-sans text-[11px] text-slate-500 mt-0.5">Tanda BEDA → Negatif</p>
+                                </div>
+                            </div>
+                            <p class="text-xs sm:text-sm"><strong>Urutan Operasi Campuran (KABATAKU):</strong></p>
+                            <ol class="list-decimal list-inside text-xs space-y-0.5 mt-1">
+                                <li>Kerjakan operasi di dalam <strong>tanda kurung ( )</strong> terlebih dahulu.</li>
+                                <li>Kerjakan <strong>Kali (×) dan Bagi (÷)</strong> secara berurutan dari kiri ke kanan.</li>
+                                <li>Kerjakan <strong>Tambah (+) dan Kurang (−)</strong> secara berurutan dari kiri ke kanan.</li>
+                            </ol>
+                        </div>
+                    </div>
+
+                    <!-- Trik Soal Kontekstual Skor Ujian -->
+                    <div class="p-4 rounded-2xl bg-sky-50 border border-sky-200 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+                        <div class="text-xs sm:text-sm">
+                            <span class="px-2 py-0.5 rounded bg-sky-600 text-white text-[10px] font-bold uppercase">Trik Soal HOTS No. 5</span>
+                            <p class="font-bold text-slate-900 mt-1">Menghitung Skor Ujian / Olimpiade</p>
+                            <p class="text-slate-600 text-xs mt-0.5">Ingat! Jika diketahui <strong>Total Soal</strong>, <strong>Soal Dijawab</strong>, dan <strong>Jawaban Benar</strong>, cari dulu jumlah soal yang <strong>Salah</strong> dan <strong>Tidak Dijawab</strong> sebelum dikalikan skor masing-masing.</p>
+                        </div>
+                        <div class="bg-white px-4 py-2.5 rounded-xl border border-sky-200 font-mono text-xs text-sky-900 shrink-0">
+                            Salah = Dijawab − Benar<br>
+                            Kosong = Total − Dijawab
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- BAB 2: FPB & KPK -->
+            <article data-bab="bab2" class="materi-card bg-white rounded-3xl border border-sky-200/80 card-elevated overflow-hidden">
+                <div class="bg-gradient-to-r from-emerald-50 via-teal-50/60 to-white px-5 sm:px-7 py-4 border-b border-emerald-200/70 flex items-center justify-between">
+                    <div class="flex items-center gap-3">
+                        <span class="w-9 h-9 rounded-xl bg-emerald-600 text-white font-mono font-extrabold flex items-center justify-center shadow-sm">02</span>
+                        <div>
+                            <h3 class="font-extrabold text-base sm:text-lg text-slate-800">FPB (Faktor Persekutuan Terbesar) & KPK</h3>
+                            <p class="text-xs text-slate-500">Kisi-kisi Soal No. 6, 7, 8, 23, 24, 31</p>
+                        </div>
+                    </div>
+                    <span class="hidden sm:inline-block px-3 py-1 bg-emerald-100 rounded-full text-xs font-bold text-emerald-800">Pohon Faktor</span>
+                </div>
+                <div class="p-5 sm:p-7 space-y-4 text-sm text-slate-700">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="p-4 rounded-2xl bg-emerald-50/60 border border-emerald-200">
+                            <h4 class="font-extrabold text-emerald-900 mb-1.5">🟢 Cara Menentukan FPB</h4>
+                            <p class="text-xs sm:text-sm mb-2">Ambil faktor prima yang <strong>SAMA</strong> saja, lalu pilih <strong>pangkat TERKECIL</strong>.</p>
+                            <div class="bg-white p-3 rounded-xl border border-emerald-200 text-xs">
+                                <strong>Kata Kunci Soal Cerita FPB:</strong><br>
+                                <em>"dibagi rata", "sama banyak", "paling banyak", "kemasan/paket/kelompok terbanyak".</em>
+                            </div>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-sky-50/60 border border-sky-200">
+                            <h4 class="font-extrabold text-sky-900 mb-1.5">🔵 Cara Menentukan KPK</h4>
+                            <p class="text-xs sm:text-sm mb-2">Ambil <strong>SEMUA</strong> faktor prima yang ada, jika sama pilih <strong>pangkat TERBESAR</strong>.</p>
+                            <div class="bg-white p-3 rounded-xl border border-sky-200 text-xs">
+                                <strong>Kata Kunci Soal Cerita KPK:</strong><br>
+                                <em>"bersama-sama lagi", "bersamaan", "berkedip bersamaan", "jadwal berulang setiap ... hari".</em>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- BAB 3: BILANGAN RASIONAL (PECAHAN, DESIMAL, PERSEN) -->
+            <article data-bab="bab3" class="materi-card bg-white rounded-3xl border border-sky-200/80 card-elevated overflow-hidden">
+                <div class="bg-gradient-to-r from-amber-50 via-yellow-50/70 to-white px-5 sm:px-7 py-4 border-b border-amber-200/70 flex items-center justify-between">
+                    <div class="flex items-center gap-3">
+                        <span class="w-9 h-9 rounded-xl bg-amber-500 text-white font-mono font-extrabold flex items-center justify-center shadow-sm">03</span>
+                        <div>
+                            <h3 class="font-extrabold text-base sm:text-lg text-slate-800">Bilangan Rasional (Pecahan, Desimal & Persen)</h3>
+                            <p class="text-xs text-slate-500">Kisi-kisi Soal No. 9, 10, 11, 12, 13, 14, 25, 26, 27, 32</p>
+                        </div>
+                    </div>
+                    <span class="hidden sm:inline-block px-3 py-1 bg-amber-100 rounded-full text-xs font-bold text-amber-800">a/b • 0,5 • 50%</span>
+                </div>
+                <div class="p-5 sm:p-7 space-y-4 text-sm text-slate-700">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+                            <h4 class="font-bold text-slate-900 mb-2 text-xs uppercase tracking-wider">1. Konversi Bentuk</h4>
+                            <ul class="space-y-1.5 text-xs">
+                                <li><strong>Pecahan → Persen:</strong> Kalikan dengan 100% (atau ubah penyebut jadi 100).<br><em>Contoh:</em> <span class="frac"><span>3</span><span>4</span></span> × 100% = <strong>75%</strong></li>
+                                <li><strong>Desimal → Pecahan:</strong><br>1 angka di belakang koma = per 10;<br>2 angka di belakang koma = per 100.<br><em>Contoh:</em> 0,35 = <span class="frac"><span>35</span><span>100</span></span> = <span class="frac"><span>7</span><span>20</span></span></li>
+                            </ul>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+                            <h4 class="font-bold text-slate-900 mb-2 text-xs uppercase tracking-wider">2. Tambah & Kurang Pecahan</h4>
+                            <ul class="space-y-1.5 text-xs">
+                                <li>Ubah pecahan campuran menjadi pecahan biasa terlebih dahulu.</li>
+                                <li><strong>Samakan penyebut</strong> menggunakan KPK dari penyebut-penyebutnya.</li>
+                                <li>Jumlahkan/kurangkan pembilangnya, lalu sederhanakan hasil akhirnya.</li>
+                            </ul>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+                            <h4 class="font-bold text-slate-900 mb-2 text-xs uppercase tracking-wider">3. Kali, Bagi & Campuran</h4>
+                            <ul class="space-y-1.5 text-xs">
+                                <li><strong>Perkalian:</strong> Atas × Atas, Bawah × Bawah (boleh dicoret/disederhanakan silang).</li>
+                                <li><strong>Pembagian:</strong> Ubah tanda (÷) menjadi (×) dan <strong>balik</strong> pecahan kedua.</li>
+                                <li><strong>Operasi Campuran:</strong> Samakan semua bentuk menjadi pecahan biasa atau desimal agar mudah dihitung.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- BAB 4: RASIO, PERBANDINGAN SENILAI, SKALA & LAJU PERUBAHAN SATUAN -->
+            <article data-bab="bab4" class="materi-card bg-white rounded-3xl border border-sky-200/80 card-elevated overflow-hidden">
+                <div class="bg-gradient-to-r from-blue-50 via-sky-50 to-white px-5 sm:px-7 py-4 border-b border-sky-200/70 flex items-center justify-between">
+                    <div class="flex items-center gap-3">
+                        <span class="w-9 h-9 rounded-xl bg-blue-600 text-white font-mono font-extrabold flex items-center justify-center shadow-sm">04</span>
+                        <div>
+                            <h3 class="font-extrabold text-base sm:text-lg text-slate-800">Rasio, Perbandingan Senilai, Skala & Laju Satuan</h3>
+                            <p class="text-xs text-slate-500">Kisi-kisi Soal No. 15, 16, 17, 18, 19, 20, 28, 29, 30, 33, 34, 35</p>
+                        </div>
+                    </div>
+                    <span class="hidden sm:inline-block px-3 py-1 bg-blue-100 rounded-full text-xs font-bold text-blue-800">1 : n • Unit Rate</span>
+                </div>
+                <div class="p-5 sm:p-7 space-y-4 text-sm text-slate-700">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="p-4 rounded-2xl bg-sky-50/70 border border-sky-200">
+                            <h4 class="font-bold text-sky-950 mb-2">📐 Rasio & Perbandingan Senilai</h4>
+                            <ul class="space-y-1.5 text-xs sm:text-sm">
+                                <li><strong>Menyederhanakan Rasio:</strong> Pastikan <strong>satuan kedua besaran SAMA</strong> sebelum dibagi FPB-nya (misal: 500 gram : 2 kg = 500 g : 2.000 g = <strong>1 : 4</strong>).</li>
+                                <li><strong>Perbandingan Bagian & Selisih/Jumlah:</strong><br>
+                                    <code class="px-2 py-0.5 bg-white rounded border border-sky-200 font-mono text-xs font-bold text-sky-800">Nilai Ditanya = (Rasio Ditanya / Rasio Diketahui) × Nilai Diketahui</code>
+                                </li>
+                                <li><strong>Perbandingan Senilai:</strong> Jika besaran A bertambah, besaran B ikut bertambah secara proporsional (contoh: jarak tempuh vs kebutuhan bensin, jumlah barang vs harga total).</li>
+                            </ul>
+                        </div>
+
+                        <div class="p-4 rounded-2xl bg-amber-50/70 border border-amber-200">
+                            <h4 class="font-bold text-amber-950 mb-2">🗺️ Skala Peta/Denah & Laju Perubahan Satuan</h4>
+                            <ul class="space-y-1.5 text-xs sm:text-sm">
+                                <li><strong>Rumus Skala:</strong>
+                                    <div class="grid grid-cols-3 gap-1.5 my-1.5 font-mono text-xs text-center">
+                                        <div class="p-1.5 bg-white rounded-lg border border-amber-200"><strong>S</strong> = JP ÷ JS</div>
+                                        <div class="p-1.5 bg-white rounded-lg border border-amber-200"><strong>JS</strong> = JP ÷ S</div>
+                                        <div class="p-1.5 bg-white rounded-lg border border-amber-200"><strong>JP</strong> = S × JS</div>
+                                    </div>
+                                    <span class="text-xs text-slate-600">Catatan: <strong>1 km = 100.000 cm</strong>. Untuk luas sebenarnya, kalikan dulu panjang dan lebar sebenarnya, baru dihitung luasnya!</span>
+                                </li>
+                                <li><strong>Laju Perubahan Satuan (Unit Rate - Soal No. 35):</strong> Membagi harga/jarak dengan 1 satuan (misal: harga per 1 gram atau per 1 lembar) untuk membandingkan paket mana yang paling hemat.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Banner Ajak Latihan -->
+            <div class="bg-gradient-to-r from-sky-600 to-blue-600 rounded-3xl p-6 text-white flex flex-col sm:flex-row items-center justify-between gap-4 shadow-lg shadow-sky-600/20">
+                <div>
+                    <h4 class="font-extrabold text-lg sm:text-xl">Sudah Paham Konsep & Rumusnya?</h4>
+                    <p class="text-xs sm:text-sm text-sky-100">Langsung uji kemampuanmu dengan mengerjakan 35 soal prediksi lengkap sesuai kisi-kisi!</p>
+                </div>
+                <button onclick="switchMainTab('soal')" class="px-6 py-3 rounded-2xl bg-amber-400 hover:bg-amber-300 text-slate-900 font-extrabold text-sm shadow transition shrink-0">
+                    Mulai Latihan 35 Soal →
+                </button>
+            </div>
+        </div>
+
+        <!-- ========================================================= -->
+        <!-- TAB 2: LATIHAN PREDIKSI 35 SOAL INTERAKTIF                -->
+        <!-- ========================================================= -->
+        <div id="view-soal" class="hidden space-y-6">
+            
+            <!-- Sticky Control Bar -->
+            <div class="bg-white rounded-3xl border border-sky-200/90 p-4 sm:p-5 card-elevated sticky top-[66px] z-30">
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                    <!-- Filter Bentuk Soal -->
+                    <div class="flex flex-wrap items-center gap-2">
+                        <button onclick="filterSoal('all')" id="f-soal-all" class="soal-filter-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-sky-600 text-white shadow-sm transition">
+                            Semua Soal (35)
+                        </button>
+                        <button onclick="filterSoal('pg')" id="f-soal-pg" class="soal-filter-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-sky-50 text-sky-900 hover:bg-sky-100 transition">
+                            Pilihan Ganda (1–20)
+                        </button>
+                        <button onclick="filterSoal('jodoh')" id="f-soal-jodoh" class="soal-filter-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-sky-50 text-sky-900 hover:bg-sky-100 transition">
+                            Menjodohkan (21–30)
+                        </button>
+                        <button onclick="filterSoal('uraian')" id="f-soal-uraian" class="soal-filter-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-sky-50 text-sky-900 hover:bg-sky-100 transition">
+                            Uraian (31–35)
+                        </button>
+                    </div>
+
+                    <!-- Skor & Tombol Periksa -->
+                    <div class="flex flex-wrap items-center justify-between sm:justify-end gap-2.5 pt-2 lg:pt-0 border-t lg:border-t-0 border-sky-100">
+                        <div class="flex items-center gap-2 bg-sky-50 px-3.5 py-1.5 rounded-xl border border-sky-200">
+                            <span class="text-xs font-semibold text-slate-600">Skor Objektif:</span>
+                            <span id="score-display" class="text-sm sm:text-base font-mono font-extrabold text-sky-700">0 / 30</span>
+                        </div>
+                        <button onclick="checkAllAnswers()" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow-sm transition flex items-center gap-1.5">
+                            <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+                            <span>Periksa Jawaban & Hitung Skor</span>
+                        </button>
+                        <button onclick="resetQuiz()" class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition flex items-center gap-1">
+                            <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
+                            <span>Reset</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Banner Hasil Evaluasi (Muncul setelah dikoreksi) -->
+                <div id="result-banner" class="hidden mt-4 p-4 rounded-2xl bg-gradient-to-r from-emerald-50 to-sky-50 border border-emerald-200 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+                    <div>
+                        <p id="result-title" class="font-extrabold text-sm sm:text-base text-slate-900">Hasil Simulasi Ujian</p>
+                        <p id="result-desc" class="text-xs text-slate-600 mt-0.5">Keterangan nilai dan status ketuntasan.</p>
+                    </div>
+                    <button onclick="switchMainTab('pembahasan')" class="px-4 py-2 rounded-xl bg-sky-600 text-white text-xs font-bold hover:bg-sky-700 transition shrink-0">
+                        Buka Tab Pembahasan Lengkap →
+                    </button>
+                </div>
+            </div>
+
+            <!-- BAGIAN A: PILIHAN GANDA (NO 1 - 20) -->
+            <section id="section-pg" class="space-y-4">
+                <div class="flex items-center gap-2 px-1">
+                    <span class="px-3 py-1 rounded-full bg-sky-600 text-white text-xs font-extrabold">BAGIAN A • PILIHAN GANDA</span>
+                    <h3 class="font-bold text-slate-800 text-sm sm:text-base">Pilihlah satu jawaban (A, B, C, atau D) yang paling tepat!</h3>
+                </div>
+                <div id="pg-container" class="space-y-4"></div>
+            </section>
+
+            <!-- BAGIAN B: MENJODOHKAN (NO 21 - 30) -->
+            <section id="section-jodoh" class="space-y-4 pt-4">
+                <div class="flex items-center gap-2 px-1">
+                    <span class="px-3 py-1 rounded-full bg-amber-500 text-white text-xs font-extrabold">BAGIAN B • MENJODOHKAN</span>
+                    <h3 class="font-bold text-slate-800 text-sm sm:text-base">Pasangkan pernyataan di sebelah kiri dengan jawaban yang sesuai di sebelah kanan!</h3>
+                </div>
+                <div class="bg-white rounded-3xl border border-sky-200/90 p-5 sm:p-7 card-elevated space-y-3.5" id="jodoh-container"></div>
+            </section>
+
+            <!-- BAGIAN C: URAIAN (NO 31 - 35) -->
+            <section id="section-uraian" class="space-y-4 pt-4">
+                <div class="flex items-center gap-2 px-1">
+                    <span class="px-3 py-1 rounded-full bg-emerald-600 text-white text-xs font-extrabold">BAGIAN C • URAIAN</span>
+                    <h3 class="font-bold text-slate-800 text-sm sm:text-base">Tuliskan langkah penyelesaian dan jawaban akhirmu pada kolom yang tersedia!</h3>
+                </div>
+                <div id="uraian-container" class="space-y-4"></div>
+            </section>
+        </div>
+
+        <!-- ========================================================= -->
+        <!-- TAB 3: PEMBAHASAN & KUNCI JAWABAN LENGKAP (35 SOAL)       -->
+        <!-- ========================================================= -->
+        <div id="view-pembahasan" class="hidden space-y-6">
+            <div class="bg-white rounded-3xl border border-sky-200 p-5 sm:p-7 card-elevated">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 border-b border-slate-100">
+                    <div>
+                        <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-extrabold">Kunci Jawaban & Pembahasan</span>
+                        <h3 class="font-extrabold text-xl sm:text-2xl text-slate-900 mt-2">Pembahasan Langkah Demi Langkah (Soal 1–35)</h3>
+                        <p class="text-xs sm:text-sm text-slate-500 mt-1">Gunakan halaman ini untuk mengevaluasi kesalahan dan memahami cara cepat menyelesaikan setiap indikator kisi-kisi.</p>
+                    </div>
+                    <button onclick="switchMainTab('soal')" class="px-4 py-2.5 rounded-xl bg-sky-50 text-sky-700 hover:bg-sky-100 font-bold text-xs border border-sky-200 transition shrink-0">
+                        ← Kembali ke Soal Latihan
+                    </button>
+                </div>
+
+                <!-- Rekap Kunci Jawaban Cepat PG & Menjodohkan -->
+                <div class="mt-5 grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="p-4 rounded-2xl bg-sky-50/70 border border-sky-200">
+                        <h4 class="font-bold text-xs uppercase tracking-wider text-sky-900 mb-2.5">Kunci Cepat Pilihan Ganda (No. 1–20)</h4>
+                        <div id="quick-key-pg" class="grid grid-cols-5 gap-1.5 font-mono text-xs"></div>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-amber-50/70 border border-amber-200">
+                        <h4 class="font-bold text-xs uppercase tracking-wider text-amber-900 mb-2.5">Kunci Cepat Menjodohkan (No. 21–30)</h4>
+                        <div id="quick-key-jodoh" class="grid grid-cols-5 gap-1.5 font-mono text-xs"></div>
+                    </div>
+                </div>
+
+                <!-- Daftar Pembahasan Detail Semua Soal -->
+                <div id="full-discussion-container" class="mt-6 space-y-4"></div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Floating Support Button (Pojok Kanan Bawah) -->
+    <div class="fixed bottom-4 right-4 z-40">
+        <a href="https://sociabuzz.com/nipp21" target="_blank" rel="noopener noreferrer"
+           class="group flex items-center gap-2 px-4 py-2.5 rounded-full bg-white/95 backdrop-blur border-2 border-amber-400 text-slate-800 font-bold text-xs shadow-lg hover:bg-amber-50 hover:scale-105 transition-all">
+            <span class="text-base group-hover:scale-125 transition-transform">❤️</span>
+            <span>Dukung Kreator</span>
+        </a>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-sky-200/80 mt-12">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+            <div>
+                <div class="flex items-center justify-center sm:justify-start gap-2 font-extrabold text-slate-800">
+                    <span class="text-sky-600 font-mono">∑</span> Sinau Matematika SMP Kelas 7
+                </div>
+                <p class="text-xs text-slate-500 mt-1">Disusun sesuai Kisi-Kisi ASAS Gasal Tahun Pelajaran 2026/2027. Tetap teliti dalam menghitung dan semoga sukses ujiannya!</p>
+            </div>
+            <a href="https://sociabuzz.com/nipp21" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-bold bg-amber-100 text-amber-900 hover:bg-amber-200 border border-amber-300 transition">
+                <span>☕ Dukung Kreator</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </a>
+        </div>
+    </footer>
+
+    <!-- Toast Notification (Pengganti alert) -->
+    <div id="toast-box" class="fixed top-20 left-1/2 -translate-x-1/2 z-50 hidden transition-all duration-300">
+        <div class="bg-slate-900 text-white px-5 py-3 rounded-2xl shadow-xl text-xs sm:text-sm font-semibold flex items-center gap-2.5 border border-sky-400/50">
+            <span class="text-amber-400 text-base">📐</span>
+            <span id="toast-message">Notifikasi</span>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT DATA & LOGIC -->
+    <script>
+        // =========================================================================
+        // 1. DATA 20 SOAL PILIHAN GANDA (NO 1 - 20 SESUAI KISI-KISI)
+        // =========================================================================
+        const pgQuestions = [
+            {
+                no: 1,
+                topik: "Bilangan Bulat • L3 (HOTS)",
+                indikator: "Menganalisis pernyataan mengenai posisi/selisih ketinggian bilangan bulat positif dan negatif",
+                tanya: "Sebuah pesawat terbang berada pada ketinggian 3.450 meter di atas permukaan laut, sedangkan tepat di bawahnya terdapat kapal selam yang menyelam pada kedalaman 420 meter di bawah permukaan laut. Pernyataan berikut yang paling tepat adalah ....",
+                opsi: [
+                    "Posisi kapal selam dapat ditulis sebagai bilangan bulat +420 meter",
+                    "Jarak vertikal antara pesawat terbang dan kapal selam adalah 3.030 meter",
+                    "Jarak vertikal antara pesawat terbang dan kapal selam adalah 3.870 meter",
+                    "Selisih ketinggian pesawat dan kapal selam adalah −3.870 meter"
+                ],
+                kunci: 2,
+                bahas: "Posisi pesawat = +3.450 m, posisi kapal selam = −420 m. Jarak vertikal (selisih) = 3.450 − (−420) = 3.450 + 420 = <strong>3.870 meter</strong>."
+            },
+            {
+                no: 2,
+                topik: "Bilangan Bulat • L1",
+                indikator: "Menghitung operasi penjumlahan dan pengurangan bilangan bulat",
+                tanya: "Hasil dari <code class='font-mono bg-slate-100 px-1.5 py-0.5 rounded'>−28 + 15 − (−19)</code> adalah ....",
+                opsi: [
+                    "−32",
+                    "−6",
+                    "6",
+                    "32"
+                ],
+                kunci: 2,
+                bahas: "−28 + 15 − (−19) = −13 + 19 = <strong>6</strong>."
+            },
+            {
+                no: 3,
+                topik: "Bilangan Bulat • L1",
+                indikator: "Menghitung operasi perkalian dan pembagian bilangan bulat",
+                tanya: "Hasil dari <code class='font-mono bg-slate-100 px-1.5 py-0.5 rounded'>(−48) ÷ 6 × (−4)</code> adalah ....",
+                opsi: [
+                    "−32",
+                    "−2",
+                    "2",
+                    "32"
+                ],
+                kunci: 3,
+                bahas: "Kerjakan dari kiri: (−48) ÷ 6 = −8. Kemudian (−8) × (−4) = <strong>32</strong> (negatif kali negatif menghasilkan positif)."
+            },
+            {
+                no: 4,
+                topik: "Bilangan Bulat • L2",
+                indikator: "Menentukan hasil operasi campuran bilangan bulat",
+                tanya: "Nilai dari <code class='font-mono bg-slate-100 px-1.5 py-0.5 rounded'>36 + (−18) × 3 − (−24) ÷ 4</code> adalah ....",
+                opsi: [
+                    "−12",
+                    "−24",
+                    "12",
+                    "60"
+                ],
+                kunci: 0,
+                bahas: "Dahulukan kali dan bagi: (−18) × 3 = −54, dan (−24) ÷ 4 = −6. Maka: 36 + (−54) − (−6) = −18 + 6 = <strong>−12</strong>."
+            },
+            {
+                no: 5,
+                topik: "Bilangan Bulat • L3 (HOTS)",
+                indikator: "Menyelesaikan masalah kontekstual terkait bilangan bulat",
+                tanya: "Dalam sebuah kompetisi Matematika yang terdiri dari 40 soal, aturan penilaiannya adalah: jawaban benar mendapat skor 4, jawaban salah skor −2, dan soal tidak dijawab skor −1. Raka berhasil menjawab 34 soal dan 27 di antaranya benar. Total skor yang diperoleh Raka adalah ....",
+                opsi: [
+                    "88",
+                    "94",
+                    "102",
+                    "108"
+                ],
+                kunci: 0,
+                bahas: "Benar = 27 → 27 × 4 = 108.<br>Salah = 34 − 27 = 7 → 7 × (−2) = −14.<br>Tidak dijawab = 40 − 34 = 6 → 6 × (−1) = −6.<br>Total skor = 108 − 14 − 6 = <strong>88</strong>."
+            },
+            {
+                no: 6,
+                topik: "FPB & KPK • L1",
+                indikator: "Menentukan KPK dan/atau FPB dari dua/tiga bilangan",
+                tanya: "KPK dan FPB dari bilangan 24, 36, dan 48 berturut-turut adalah ....",
+                opsi: [
+                    "144 dan 12",
+                    "144 dan 6",
+                    "72 dan 12",
+                    "288 dan 24"
+                ],
+                kunci: 0,
+                bahas: "Faktorisasi prima: 24 = 2³ × 3; 36 = 2² × 3²; 48 = 2⁴ × 3.<br>KPK = 2⁴ × 3² = 16 × 9 = <strong>144</strong>.<br>FPB = 2² × 3 = 4 × 3 = <strong>12</strong>."
+            },
+            {
+                no: 7,
+                topik: "FPB & KPK • L2",
+                indikator: "Menyelesaikan masalah kontekstual terkait KPK",
+                tanya: "Dina berlatih renang setiap 4 hari sekali, Sinta setiap 6 hari sekali, dan Ayu setiap 8 hari sekali. Jika pada tanggal 2 November 2026 mereka berlatih renang bersama-sama untuk pertama kalinya, maka mereka akan berlatih renang bersama lagi pada tanggal ....",
+                opsi: [
+                    "24 November 2026",
+                    "26 November 2026",
+                    "28 November 2026",
+                    "30 November 2026"
+                ],
+                kunci: 1,
+                bahas: "Cari KPK dari 4, 6, dan 8 → KPK = 24 hari.<br>Tanggal bersama lagi = 2 November + 24 hari = <strong>26 November 2026</strong>."
+            },
+            {
+                no: 8,
+                topik: "FPB & KPK • L2",
+                indikator: "Menyelesaikan masalah kontekstual terkait FPB",
+                tanya: "Panitia bakti sosial memiliki 60 bungkus mi instan, 45 botol minyak goreng, dan 75 bungkus gula pasir. Barang-barang tersebut akan dikemas ke dalam bingkisan dengan jumlah dan jenis yang sama banyak. Banyaknya minyak goreng dalam setiap bingkisan adalah ....",
+                opsi: [
+                    "3 botol",
+                    "4 botol",
+                    "5 botol",
+                    "15 botol"
+                ],
+                kunci: 0,
+                bahas: "FPB dari 60, 45, dan 75 adalah <strong>15</strong> (jumlah bingkisan terbanyak).<br>Banyak minyak goreng tiap bingkisan = 45 ÷ 15 = <strong>3 botol</strong>."
+            },
+            {
+                no: 9,
+                topik: "Bilangan Rasional • L1",
+                indikator: "Mengubah bentuk pecahan",
+                tanya: "Bentuk pecahan campuran paling sederhana dari bilangan desimal <code class='font-mono bg-slate-100 px-1.5 py-0.5 rounded'>2,65</code> adalah ....",
+                opsi: [
+                    "2 <span class='frac'><span>13</span><span>20</span></span>",
+                    "2 <span class='frac'><span>65</span><span>10</span></span>",
+                    "2 <span class='frac'><span>3</span><span>5</span></span>",
+                    "2 <span class='frac'><span>17</span><span>20</span></span>"
+                ],
+                kunci: 0,
+                bahas: "2,65 = 2 + <span class='frac'><span>65</span><span>100</span></span>. Sederhanakan <span class='frac'><span>65</span><span>100</span></span> dibagi 5 menjadi <span class='frac'><span>13</span><span>20</span></span>. Jadi hasilnya <strong>2 <span class='frac'><span>13</span><span>20</span></span></strong>."
+            },
+            {
+                no: 10,
+                topik: "Bilangan Rasional • L2",
+                indikator: "Menghitung operasi penjumlahan dan pengurangan pecahan",
+                tanya: "Hasil dari <code class='font-mono bg-slate-100 px-1.5 py-0.5 rounded'>3 <span class='frac'><span>1</span><span>4</span></span> − 1 <span class='frac'><span>2</span><span>3</span></span> + <span class='frac'><span>5</span><span>6</span></span></code> adalah ....",
+                opsi: [
+                    "2 <span class='frac'><span>5</span><span>12</span></span>",
+                    "2 <span class='frac'><span>7</span><span>12</span></span>",
+                    "1 <span class='frac'><span>11</span><span>12</span></span>",
+                    "2 <span class='frac'><span>1</span><span>4</span></span>"
+                ],
+                kunci: 0,
+                bahas: "Ubah ke pecahan biasa: <span class='frac'><span>13</span><span>4</span></span> − <span class='frac'><span>5</span><span>3</span></span> + <span class='frac'><span>5</span><span>6</span></span>. Samakan penyebut (KPK 12): <span class='frac'><span>39</span><span>12</span></span> − <span class='frac'><span>20</span><span>12</span></span> + <span class='frac'><span>10</span><span>12</span></span> = <span class='frac'><span>29</span><span>12</span></span> = <strong>2 <span class='frac'><span>5</span><span>12</span></span></strong>."
+            },
+            {
+                no: 11,
+                topik: "Bilangan Rasional • L2",
+                indikator: "Menghitung operasi perkalian dan pembagian pecahan",
+                tanya: "Hasil dari <code class='font-mono bg-slate-100 px-1.5 py-0.5 rounded'>2 <span class='frac'><span>2</span><span>5</span></span> × <span class='frac'><span>3</span><span>4</span></span> ÷ 1 <span class='frac'><span>1</span><span>2</span></span></code> adalah ....",
+                opsi: [
+                    "1 <span class='frac'><span>1</span><span>5</span></span>",
+                    "1 <span class='frac'><span>2</span><span>5</span></span>",
+                    "2 <span class='frac'><span>7</span><span>10</span></span>",
+                    "<span class='frac'><span>4</span><span>5</span></span>"
+                ],
+                kunci: 0,
+                bahas: "<span class='frac'><span>12</span><span>5</span></span> × <span class='frac'><span>3</span><span>4</span></span> ÷ <span class='frac'><span>3</span><span>2</span></span> = <span class='frac'><span>12</span><span>5</span></span> × <span class='frac'><span>3</span><span>4</span></span> × <span class='frac'><span>2</span><span>3</span></span> = <span class='frac'><span>72</span><span>60</span></span> = <span class='frac'><span>6</span><span>5</span></span> = <strong>1 <span class='frac'><span>1</span><span>5</span></span></strong>."
+            },
+            {
+                no: 12,
+                topik: "Bilangan Rasional • L2",
+                indikator: "Menghitung operasi campuran pecahan, desimal, dan persen",
+                tanya: "Hasil dari <code class='font-mono bg-slate-100 px-1.5 py-0.5 rounded'>1,5 + 40% × <span class='frac'><span>3</span><span>4</span></span></code> adalah ....",
+                opsi: [
+                    "1,8",
+                    "1,425",
+                    "2,1",
+                    "1,75"
+                ],
+                kunci: 0,
+                bahas: "Dahulukan perkalian: 40% × <span class='frac'><span>3</span><span>4</span></span> = 0,4 × 0,75 = 0,3. Kemudian 1,5 + 0,3 = <strong>1,8</strong>."
+            },
+            {
+                no: 13,
+                topik: "Bilangan Rasional • L3 (HOTS)",
+                indikator: "Menyelesaikan masalah kontekstual terkait bilangan rasional",
+                tanya: "Pak Hendra memiliki sebidang tanah seluas 1.200 m². Sebanyak <span class='frac'><span>1</span><span>3</span></span> bagian tanah ditanami jagung, <span class='frac'><span>2</span><span>5</span></span> bagian ditanami singkong, dan sisanya dibuat kolam ikan. Luas tanah yang dibuat kolam ikan adalah ....",
+                opsi: [
+                    "320 m²",
+                    "400 m²",
+                    "480 m²",
+                    "880 m²"
+                ],
+                kunci: 0,
+                bahas: "Bagian kolam = 1 − (<span class='frac'><span>1</span><span>3</span></span> + <span class='frac'><span>2</span><span>5</span></span>) = 1 − (<span class='frac'><span>5</span><span>15</span></span> + <span class='frac'><span>6</span><span>15</span></span>) = 1 − <span class='frac'><span>11</span><span>15</span></span> = <span class='frac'><span>4</span><span>15</span></span> bagian.<br>Luas kolam = <span class='frac'><span>4</span><span>15</span></span> × 1.200 = <strong>320 m²</strong>."
+            },
+            {
+                no: 14,
+                topik: "Bilangan Rasional • L2",
+                indikator: "Menyelesaikan masalah kontekstual terkait bilangan rasional",
+                tanya: "Ibu membeli 4 <span class='frac'><span>1</span><span>2</span></span> kg gula pasir. Gula tersebut akan dimasukkan ke dalam beberapa kantong plastik kecil yang masing-masing berisi <span class='frac'><span>3</span><span>4</span></span> kg. Banyak kantong plastik yang dibutuhkan Ibu adalah ....",
+                opsi: [
+                    "5 kantong",
+                    "6 kantong",
+                    "7 kantong",
+                    "8 kantong"
+                ],
+                kunci: 1,
+                bahas: "Banyak kantong = 4 <span class='frac'><span>1</span><span>2</span></span> ÷ <span class='frac'><span>3</span><span>4</span></span> = <span class='frac'><span>9</span><span>2</span></span> × <span class='frac'><span>4</span><span>3</span></span> = <span class='frac'><span>36</span><span>6</span></span> = <strong>6 kantong</strong>."
+            },
+            {
+                no: 15,
+                topik: "Rasio / Perbandingan • L2",
+                indikator: "Menentukan perbandingan sederhana dua kuantitas",
+                tanya: "Bentuk paling sederhana dari perbandingan <code class='font-mono bg-slate-100 px-1.5 py-0.5 rounded'>45 menit : 1,5 jam</code> adalah ....",
+                opsi: [
+                    "1 : 2",
+                    "2 : 3",
+                    "3 : 4",
+                    "1 : 3"
+                ],
+                kunci: 0,
+                bahas: "Samakan satuan ke menit: 1,5 jam = 1,5 × 60 = 90 menit.<br>Perbandingan = 45 : 90 (bagi 45) = <strong>1 : 2</strong>."
+            },
+            {
+                no: 16,
+                topik: "Rasio / Perbandingan • L2",
+                indikator: "Menentukan perbandingan sederhana bagian terhadap keseluruhan",
+                tanya: "Di dalam sebuah kotak terdapat 18 bola merah dan 12 bola biru. Perbandingan banyak bola biru terhadap <strong>seluruh bola</strong> di dalam kotak adalah ....",
+                opsi: [
+                    "2 : 3",
+                    "3 : 5",
+                    "2 : 5",
+                    "3 : 2"
+                ],
+                kunci: 2,
+                bahas: "Total seluruh bola = 18 + 12 = 30 bola.<br>Perbandingan bola biru : seluruh bola = 12 : 30 (bagi 6) = <strong>2 : 5</strong>."
+            },
+            {
+                no: 17,
+                topik: "Rasio / Perbandingan • L3 (HOTS)",
+                indikator: "Menyelesaikan masalah perbandingan bagian dari dua jenis benda",
+                tanya: "Perbandingan banyak kelereng Fadil dan Gilang adalah 5 : 8. Jika selisih kelereng mereka berdua adalah 21 butir, maka jumlah kelereng Fadil dan Gilang adalah ....",
+                opsi: [
+                    "35 butir",
+                    "56 butir",
+                    "91 butir",
+                    "105 butir"
+                ],
+                kunci: 2,
+                bahas: "Selisih rasio = 8 − 5 = 3; Jumlah rasio = 8 + 5 = 13.<br>Jumlah kelereng = <span class='frac'><span>13</span><span>3</span></span> × 21 = 13 × 7 = <strong>91 butir</strong>."
+            },
+            {
+                no: 18,
+                topik: "Perbandingan Senilai • L2",
+                indikator: "Menyelesaikan masalah perbandingan senilai",
+                tanya: "Untuk membuat 15 loyang kue bolu diperlukan 6 kg tepung terigu. Jika toko kue tersebut mendapat pesanan 40 loyang kue bolu yang sama, banyak tepung terigu yang diperlukan adalah ....",
+                opsi: [
+                    "12 kg",
+                    "14 kg",
+                    "16 kg",
+                    "18 kg"
+                ],
+                kunci: 2,
+                bahas: "Perbandingan senilai: <span class='frac'><span>15</span><span>40</span></span> = <span class='frac'><span>6</span><span>x</span></span> → 15x = 240 → x = <strong>16 kg</strong>."
+            },
+            {
+                no: 19,
+                topik: "Skala • L3 (HOTS)",
+                indikator: "Menghitung ukuran pada peta atau sebenarnya berdasarkan denah dan skala",
+                tanya: "Sebuah taman berbentuk persegi panjang digambar pada denah dengan ukuran panjang 8 cm dan lebar 5 cm. Jika denah tersebut menggunakan skala <code class='font-mono bg-slate-100 px-1.5 py-0.5 rounded'>1 : 400</code>, maka luas taman sebenarnya adalah ....",
+                opsi: [
+                    "160 m²",
+                    "320 m²",
+                    "640 m²",
+                    "1.600 m²"
+                ],
+                kunci: 2,
+                bahas: "Panjang sebenarnya = 8 cm × 400 = 3.200 cm = 32 m.<br>Lebar sebenarnya = 5 cm × 400 = 2.000 cm = 20 m.<br>Luas sebenarnya = 32 m × 20 m = <strong>640 m²</strong>."
+            },
+            {
+                no: 20,
+                topik: "Perbandingan Senilai • L2",
+                indikator: "Menghitung kebutuhan bensin berdasarkan jarak tempuh",
+                tanya: "Sebuah mobil menghabiskan 4 liter bensin untuk menempuh jarak 52 km. Jika mobil tersebut akan menempuh jarak 195 km dengan kondisi jalan yang sama, bensin yang dibutuhkan adalah ....",
+                opsi: [
+                    "12 liter",
+                    "14 liter",
+                    "15 liter",
+                    "16 liter"
+                ],
+                kunci: 2,
+                bahas: "Jarak per 1 liter = 52 ÷ 4 = 13 km/liter.<br>Bensin untuk 195 km = 195 ÷ 13 = <strong>15 liter</strong>."
+            }
+        ];
+
+        // =========================================================================
+        // 2. DATA 10 SOAL MENJODOHKAN (NO 21 - 30 SESUAI KISI-KISI)
+        // =========================================================================
+        const jodohOptions = [
+            { id: "A", text: "−17" },
+            { id: "B", text: "< (kurang dari)" },
+            { id: "C", text: "72" },
+            { id: "D", text: "14" },
+            { id: "E", text: "65%" },
+            { id: "F", text: "3/8" },
+            { id: "G", text: "3/10" },
+            { id: "H", text: "3 : 4" },
+            { id: "I", text: "15 km" },
+            { id: "J", text: "15" }
+        ];
+
+        const jodohQuestions = [
+            { no: 21, soal: "Hasil dari operasi bilangan bulat <code class='font-mono bg-slate-100 px-1.5 py-0.5 rounded'>−25 − (−8)</code>", kunci: "A", bahas: "−25 − (−8) = −25 + 8 = −17." },
+            { no: 22, soal: "Tanda ketidaksamaan yang tepat untuk melengkapi <code class='font-mono bg-slate-100 px-1.5 py-0.5 rounded'>−19 ... −11</code>", kunci: "B", bahas: "Pada garis bilangan, −19 terletak di sebelah kiri −11, sehingga −19 < −11." },
+            { no: 23, soal: "Kelipatan Persekutuan Terkecil (KPK) dari 18 dan 24", kunci: "C", bahas: "18 = 2 × 3² dan 24 = 2³ × 3 → KPK = 2³ × 3² = 8 × 9 = 72." },
+            { no: 24, soal: "Faktor Persekutuan Terbesar (FPB) dari 42 dan 56", kunci: "D", bahas: "42 = 2 × 3 × 7 dan 56 = 2³ × 7 → FPB = 2 × 7 = 14." },
+            { no: 25, soal: "Bentuk persen dari pecahan biasa <span class='frac'><span>13</span><span>20</span></span>", kunci: "E", bahas: "(13/20) × 100% = 13 × 5% = 65%." },
+            { no: 26, soal: "Bentuk pecahan paling sederhana dari desimal <code class='font-mono bg-slate-100 px-1.5 py-0.5 rounded'>0,375</code>", kunci: "F", bahas: "0,375 = 375/1000 (dibagi 125) = 3/8." },
+            { no: 27, soal: "Hasil pembagian pecahan <span class='frac'><span>3</span><span>5</span></span> ÷ 2", kunci: "G", bahas: "(3/5) × (1/2) = 3/10." },
+            { no: 28, soal: "Bentuk sederhana dari rasio <code class='font-mono bg-slate-100 px-1.5 py-0.5 rounded'>750 gram : 1 kg</code>", kunci: "H", bahas: "750 gram : 1.000 gram (dibagi 250) = 3 : 4." },
+            { no: 29, soal: "Jarak sebenarnya jika jarak pada peta 5 cm dengan skala <code class='font-mono bg-slate-100 px-1.5 py-0.5 rounded'>1 : 300.000</code>", kunci: "I", bahas: "JS = 5 cm × 300.000 = 1.500.000 cm = 15 km." },
+            { no: 30, soal: "Nilai <code class='font-mono bg-slate-100 px-1.5 py-0.5 rounded'>x</code> yang memenuhi proporsi ekuivalen <span class='frac'><span>3</span><span>4</span></span> = <span class='frac'><span>x</span><span>20</span></span>", kunci: "J", bahas: "x = (3 × 20) ÷ 4 = 60 ÷ 4 = 15." }
+        ];
+
+        // =========================================================================
+        // 3. DATA 5 SOAL URAIAN (NO 31 - 35 SESUAI KISI-KISI)
+        // =========================================================================
+        const uraianQuestions = [
+            {
+                no: 31,
+                topik: "FPB & KPK • L3 (HOTS)",
+                indikator: "Menyelesaikan masalah kontekstual terkait KPK dan FPB",
+                soal: "Tiga buah lampu hias di taman kota berkedip secara berkala. Lampu merah berkedip setiap 12 detik, lampu kuning setiap 15 detik, dan lampu hijau setiap 20 detik. Jika pada pukul 19.30.00 ketiga lampu tersebut berkedip bersamaan, pada pukul berapa ketiga lampu itu akan berkedip bersamaan lagi untuk yang kedua kalinya setelah pukul 19.30.00?",
+                kunci: "Ketiga lampu akan berkedip bersamaan lagi untuk kedua kalinya setelah pukul 19.30.00 pada pukul <strong>19.32.00</strong>.",
+                bahas: "<strong>Langkah 1:</strong> Tentukan KPK dari 12, 15, dan 20.<br>• 12 = 2² × 3<br>• 15 = 3 × 5<br>• 20 = 2² × 5<br>KPK = 2² × 3 × 5 = 4 × 3 × 5 = <strong>60 detik</strong> (1 menit).<br><strong>Langkah 2:</strong> Kedipan bersama ke-1 setelah 19.30.00 = 19.30.00 + 1 menit = 19.31.00.<br>Kedipan bersama ke-2 setelah 19.30.00 = 19.30.00 + (2 × 1 menit) = <strong>19.32.00</strong>."
+            },
+            {
+                no: 32,
+                topik: "Bilangan Rasional • L2",
+                indikator: "Menyelesaikan masalah kontekstual terkait bilangan rasional",
+                soal: "Nadia mendapat uang saku bulanan sebesar Rp300.000,00. Sebanyak 40% dari uang tersebut ditabung, 0,25 bagian digunakan untuk membeli alat tulis, dan sisanya digunakan untuk keperluan sehari-hari. Hitunglah besar uang Nadia yang digunakan untuk keperluan sehari-hari!",
+                kunci: "Besar uang Nadia untuk keperluan sehari-hari adalah <strong>Rp105.000,00</strong>.",
+                bahas: "<strong>Langkah 1:</strong> Samakan ke bentuk persen atau hitung masing-masing nominal:<br>• Ditabung = 40% × Rp300.000 = Rp120.000,00.<br>• Alat tulis = 0,25 (25%) × Rp300.000 = Rp75.000,00.<br><strong>Langkah 2:</strong> Hitung sisanya:<br>Keperluan sehari-hari = Rp300.000 − (Rp120.000 + Rp75.000) = Rp300.000 − Rp195.000 = <strong>Rp105.000,00</strong>."
+            },
+            {
+                no: 33,
+                topik: "Skala Denah • L2",
+                indikator: "Menghitung ukuran pada peta atau sebenarnya berdasarkan denah dan skala",
+                soal: "Denah ruang kelas VII-A digambar dengan skala 1 : 150. Pada denah tersebut, panjang ruang kelas adalah 6 cm dan lebarnya 4 cm. Hitunglah:\na. Panjang dan lebar ruang kelas sebenarnya (dalam meter)!\nb. Keliling ruang kelas sebenarnya!",
+                kunci: "a. Panjang sebenarnya = <strong>9 m</strong> dan lebar sebenarnya = <strong>6 m</strong>.<br>b. Keliling ruang kelas sebenarnya = <strong>30 m</strong>.",
+                bahas: "<strong>a. Ukuran Sebenarnya:</strong><br>• Panjang sebenarnya = 6 cm × 150 = 900 cm = <strong>9 meter</strong>.<br>• Lebar sebenarnya = 4 cm × 150 = 600 cm = <strong>6 meter</strong>.<br><strong>b. Keliling Sebenarnya:</strong><br>• Keliling = 2 × (p + l) = 2 × (9 m + 6 m) = 2 × 15 m = <strong>30 meter</strong>."
+            },
+            {
+                no: 34,
+                topik: "Perbandingan Senilai • L2",
+                indikator: "Menyelesaikan masalah perbandingan senilai",
+                soal: "Sebuah konveksi mampu menjahit 24 seragam sekolah dalam waktu 3 hari dengan jumlah penjahit yang tetap. Jika konveksi tersebut menerima pesanan 120 seragam sekolah, berapa hari waktu yang dibutuhkan untuk menyelesaikannya?",
+                kunci: "Waktu yang dibutuhkan adalah <strong>15 hari</strong>.",
+                bahas: "Gunakan perbandingan senilai:<br>• 24 seragam → 3 hari (berarti 1 hari menghasilkan 24 ÷ 3 = 8 seragam).<br>• Untuk 120 seragam = 120 ÷ 8 = <strong>15 hari</strong>.<br><em>(Atau: 24/120 = 3/x → 1/5 = 3/x → x = 15 hari).</em>"
+            },
+            {
+                no: 35,
+                topik: "Laju Perubahan Satuan • L3 (HOTS)",
+                indikator: "Menentukan laju perubahan satuan sebagai dasar membuat keputusan",
+                soal: "Ibu ingin membeli susu bubuk merek yang sama di minimarket. Tersedia tiga pilihan kemasan promo sebagai berikut:\n• Kemasan A (Kotak Kecil): Berat 200 gram dengan harga Rp24.000,00.\n• Kemasan B (Kotak Sedang): Berat 400 gram dengan harga Rp46.000,00.\n• Kemasan C (Kotak Besar): Berat 800 gram dengan harga Rp88.000,00.\nBerdasarkan laju perubahan satuan (harga per 100 gram atau per gram), kemasan manakah yang paling hemat untuk dibeli Ibu? Jelaskan alasanmu!",
+                kunci: "Kemasan yang paling hemat adalah <strong>Kemasan C (800 gram)</strong> karena memiliki harga satuan terendah yaitu <strong>Rp110/gram</strong> (atau Rp11.000 per 100 gram).",
+                bahas: "Hitung laju harga satuan (per 100 gram) untuk masing-masing kemasan:<br>• <strong>Kemasan A:</strong> Rp24.000 ÷ 2 = <strong>Rp12.000 per 100 gram</strong> (Rp120/gram).<br>• <strong>Kemasan B:</strong> Rp46.000 ÷ 4 = <strong>Rp11.500 per 100 gram</strong> (Rp115/gram).<br>• <strong>Kemasan C:</strong> Rp88.000 ÷ 8 = <strong>Rp11.000 per 100 gram</strong> (Rp110/gram).<br><strong>Kesimpulan:</strong> Ibu sebaiknya memilih <strong>Kemasan C</strong> karena harga satuannya paling murah sehingga lebih hemat Rp1.000 per 100 gram dibanding Kemasan A."
+            }
+        ];
+
+        // State aplikasi
+        let userPgAnswers = {};
+        let userJodohAnswers = {};
+        let isSubmitted = false;
+
+        // Timer State (90 menit = 5400 detik)
+        let timeLeft = 90 * 60;
+        let timerInterval = null;
+        let isTimerRunning = false;
+
+        // =========================================================================
+        // RENDER SOAL & PEMBAHASAN
+        // =========================================================================
+        function renderPG() {
+            const container = document.getElementById('pg-container');
+            container.innerHTML = pgQuestions.map((q) => {
+                const letters = ['A', 'B', 'C', 'D'];
+                const optionsHtml = q.opsi.map((opt, idx) => {
+                    const selected = userPgAnswers[q.no] === idx;
+                    let btnClass = "border-slate-200 bg-white hover:bg-sky-50/70 hover:border-sky-300 text-slate-700";
+                    let badgeClass = "bg-slate-100 text-slate-700";
+
+                    if (selected && !isSubmitted) {
+                        btnClass = "border-sky-500 bg-sky-50 text-sky-950 ring-2 ring-sky-400/30";
+                        badgeClass = "bg-sky-600 text-white";
+                    } else if (isSubmitted) {
+                        if (idx === q.kunci) {
+                            btnClass = "border-emerald-500 bg-emerald-50 text-emerald-950 font-semibold";
+                            badgeClass = "bg-emerald-600 text-white";
+                        } else if (selected && idx !== q.kunci) {
+                            btnClass = "border-rose-400 bg-rose-50 text-rose-900";
+                            badgeClass = "bg-rose-500 text-white";
+                        } else {
+                            btnClass = "border-slate-200 bg-slate-50/60 text-slate-400";
+                        }
+                    }
+
+                    return `
+                        <button type="button" onclick="selectPg(${q.no}, ${idx})"
+                                class="w-full text-left p-3 sm:p-3.5 rounded-2xl border transition-all flex items-center gap-3 ${btnClass}">
+                            <span class="w-7 h-7 rounded-xl font-mono font-extrabold text-xs flex items-center justify-center shrink-0 ${badgeClass}">
+                                ${letters[idx]}
+                            </span>
+                            <span class="text-xs sm:text-sm leading-relaxed">${opt}</span>
+                        </button>
+                    `;
+                }).join('');
+
+                const bahasHtml = isSubmitted ? `
+                    <div class="mt-4 p-3.5 rounded-2xl bg-sky-50 border border-sky-200 text-xs sm:text-sm text-sky-950 leading-relaxed">
+                        <span class="font-extrabold text-sky-700">💡 Pembahasan (Kunci: ${letters[q.kunci]}):</span><br>${q.bahas}
+                    </div>
+                ` : '';
+
+                return `
+                    <div class="bg-white rounded-3xl border border-sky-200/80 p-5 sm:p-6 card-elevated">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-sky-100 text-sky-900 font-mono text-xs font-extrabold">
+                                Soal No. ${q.no}
+                            </span>
+                            <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600">${q.topik}</span>
+                        </div>
+                        <p class="font-semibold text-slate-800 text-sm sm:text-base mb-4 leading-relaxed">${q.tanya}</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                            ${optionsHtml}
+                        </div>
+                        ${bahasHtml}
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function renderJodoh() {
+            const container = document.getElementById('jodoh-container');
+            container.innerHTML = jodohQuestions.map((q) => {
+                const currentVal = userJodohAnswers[q.no] || "";
+                let selectBorder = "border-sky-300 bg-sky-50/40 text-slate-800";
+                if (isSubmitted) {
+                    if (currentVal === q.kunci) {
+                        selectBorder = "border-emerald-500 bg-emerald-50 text-emerald-900 font-bold";
+                    } else {
+                        selectBorder = "border-rose-400 bg-rose-50 text-rose-900 font-bold";
+                    }
+                }
+
+                const optsHtml = `<option value="">-- Pilih Jawaban --</option>` + jodohOptions.map(o => {
+                    return `<option value="${o.id}" ${currentVal === o.id ? 'selected' : ''}>${o.id}. ${o.text}</option>`;
+                }).join('');
+
+                const bahasHtml = isSubmitted ? `
+                    <div class="mt-2.5 text-xs text-sky-900 bg-sky-50 px-3.5 py-2 rounded-xl border border-sky-200">
+                        <strong>Kunci (${q.kunci}):</strong> ${q.bahas}
+                    </div>
+                ` : '';
+
+                return `
+                    <div class="p-4 rounded-2xl border border-slate-200/90 hover:border-sky-300 transition bg-white">
+                        <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+                            <div class="flex items-start gap-3">
+                                <span class="px-2.5 py-1 rounded-xl bg-amber-100 text-amber-900 font-mono font-extrabold text-xs shrink-0 mt-0.5">
+                                    No. ${q.no}
+                                </span>
+                                <p class="text-xs sm:text-sm font-semibold text-slate-800 leading-relaxed">${q.soal}</p>
+                            </div>
+                            <select onchange="selectJodoh(${q.no}, this.value)"
+                                    class="w-full md:w-64 p-2.5 rounded-xl border text-xs sm:text-sm font-medium focus:outline-none focus:ring-2 focus:ring-sky-400 ${selectBorder}">
+                                ${optsHtml}
+                            </select>
+                        </div>
+                        ${bahasHtml}
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function renderUraian() {
+            const container = document.getElementById('uraian-container');
+            container.innerHTML = uraianQuestions.map((q) => {
+                return `
+                    <div class="bg-white rounded-3xl border border-sky-200/80 p-5 sm:p-6 card-elevated">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-900 font-mono text-xs font-extrabold">
+                                Uraian No. ${q.no}
+                            </span>
+                            <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600">${q.topik}</span>
+                        </div>
+                        <div class="text-xs sm:text-sm font-semibold text-slate-800 whitespace-pre-line leading-relaxed mb-4">
+                            ${q.soal}
+                        </div>
+                        <textarea rows="3" placeholder="Tuliskan langkah perhitungan dan jawaban akhirmu di sini..."
+                                  class="w-full p-3.5 rounded-2xl border border-slate-200 bg-slate-50/60 font-mono text-xs sm:text-sm focus:outline-none focus:border-sky-400 focus:bg-white transition"></textarea>
+                        <div class="mt-3 flex justify-end">
+                            <button type="button" onclick="toggleUraianKey(${q.no})"
+                                    class="px-4 py-2 rounded-xl bg-sky-100 hover:bg-sky-200 text-sky-900 font-bold text-xs transition flex items-center gap-1.5">
+                                <i data-lucide="eye" class="w-3.5 h-3.5"></i>
+                                <span>Lihat Langkah Penyelesaian & Kunci</span>
+                            </button>
+                        </div>
+                        <div id="uraian-key-${q.no}" class="hidden mt-4 p-4 rounded-2xl bg-emerald-50/80 border border-emerald-200 text-xs sm:text-sm text-slate-800 space-y-2 leading-relaxed">
+                            <p class="font-extrabold text-emerald-800">✅ Jawaban Akhir:</p>
+                            <p>${q.kunci}</p>
+                            <div class="pt-2 border-t border-emerald-200/70 text-xs text-slate-700">
+                                <strong>Langkah Penyelesaian:</strong><br>${q.bahas}
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function renderFullPembahasan() {
+            const letters = ['A', 'B', 'C', 'D'];
+            // Quick Key PG
+            document.getElementById('quick-key-pg').innerHTML = pgQuestions.map(q => `
+                <div class="p-1.5 bg-white rounded-lg border border-sky-200 text-center">
+                    <span class="text-slate-500">${q.no}.</span> <strong class="text-sky-700">${letters[q.kunci]}</strong>
+                </div>
+            `).join('');
+
+            // Quick Key Jodoh
+            document.getElementById('quick-key-jodoh').innerHTML = jodohQuestions.map(q => `
+                <div class="p-1.5 bg-white rounded-lg border border-amber-200 text-center">
+                    <span class="text-slate-500">${q.no}.</span> <strong class="text-amber-700">${q.kunci}</strong>
+                </div>
+            `).join('');
+
+            // Full Discussion List
+            const container = document.getElementById('full-discussion-container');
+            let html = '';
+
+            // PG
+            pgQuestions.forEach(q => {
+                html += `
+                    <div class="p-4 sm:p-5 rounded-2xl border border-slate-200 bg-slate-50/50">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+                            <span class="font-mono font-extrabold text-xs text-sky-700">No. ${q.no} (Pilihan Ganda • Kunci: ${letters[q.kunci]})</span>
+                            <span class="text-[11px] text-slate-500">${q.indikator}</span>
+                        </div>
+                        <p class="text-xs sm:text-sm font-bold text-slate-800 mb-2">${q.tanya}</p>
+                        <div class="text-xs sm:text-sm text-slate-700 bg-white p-3 rounded-xl border border-sky-100 leading-relaxed">
+                            <strong class="text-emerald-700">Penyelesaian:</strong> ${q.bahas}
+                        </div>
+                    </div>
+                `;
+            });
+
+            // Jodoh
+            jodohQuestions.forEach(q => {
+                const optText = jodohOptions.find(o => o.id === q.kunci)?.text || '';
+                html += `
+                    <div class="p-4 sm:p-5 rounded-2xl border border-slate-200 bg-amber-50/30">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+                            <span class="font-mono font-extrabold text-xs text-amber-800">No. ${q.no} (Menjodohkan • Kunci: ${q.kunci}. ${optText})</span>
+                        </div>
+                        <p class="text-xs sm:text-sm font-bold text-slate-800 mb-2">${q.soal}</p>
+                        <div class="text-xs sm:text-sm text-slate-700 bg-white p-3 rounded-xl border border-amber-100">
+                            <strong class="text-amber-700">Keterangan:</strong> ${q.bahas}
+                        </div>
+                    </div>
+                `;
+            });
+
+            // Uraian
+            uraianQuestions.forEach(q => {
+                html += `
+                    <div class="p-4 sm:p-5 rounded-2xl border border-emerald-200 bg-emerald-50/30">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+                            <span class="font-mono font-extrabold text-xs text-emerald-800">No. ${q.no} (Uraian • ${q.topik})</span>
+                        </div>
+                        <p class="text-xs sm:text-sm font-bold text-slate-800 whitespace-pre-line mb-2">${q.soal}</p>
+                        <div class="text-xs sm:text-sm text-slate-700 bg-white p-3.5 rounded-xl border border-emerald-100 space-y-1.5 leading-relaxed">
+                            <p><strong class="text-emerald-700">Jawaban Akhir:</strong> ${q.kunci}</p>
+                            <p class="text-xs text-slate-600 pt-1 border-t border-slate-100"><strong>Langkah Pengerjaan:</strong><br>${q.bahas}</p>
+                        </div>
+                    </div>
+                `;
+            });
+
+            container.innerHTML = html;
+        }
+
+        // =========================================================================
+        // INTERACTION HANDLERS
+        // =========================================================================
+        function selectPg(no, idx) {
+            if (isSubmitted) return;
+            userPgAnswers[no] = idx;
+            updateScoreLive();
+            renderPG();
+        }
+
+        function selectJodoh(no, val) {
+            if (isSubmitted) return;
+            userJodohAnswers[no] = val;
+            updateScoreLive();
+        }
+
+        function toggleUraianKey(no) {
+            const el = document.getElementById(`uraian-key-${no}`);
+            el.classList.toggle('hidden');
+        }
+
+        function updateScoreLive() {
+            let correct = 0;
+            pgQuestions.forEach(q => {
+                if (userPgAnswers[q.no] === q.kunci) correct++;
+            });
+            jodohQuestions.forEach(q => {
+                if (userJodohAnswers[q.no] === q.kunci) correct++;
+            });
+            document.getElementById('score-display').textContent = `${correct} / 30`;
+            return correct;
+        }
+
+        function checkAllAnswers() {
+            isSubmitted = true;
+            const score = updateScoreLive();
+            const percent = Math.round((score / 30) * 100);
+            renderPG();
+            renderJodoh();
+            uraianQuestions.forEach(q => {
+                document.getElementById(`uraian-key-${q.no}`).classList.remove('hidden');
+            });
+
+            const banner = document.getElementById('result-banner');
+            const title = document.getElementById('result-title');
+            const desc = document.getElementById('result-desc');
+            banner.classList.remove('hidden');
+
+            if (percent >= 80) {
+                title.textContent = `🎉 Luar Biasa! Skor Objektifmu: ${score}/30 (Nilai: ${percent})`;
+                desc.textContent = "Penguasaan materimu sudah sangat matang untuk ujian ASAS Matematika besok!";
+            } else if (percent >= 65) {
+                title.textContent = `👍 Bagus! Skor Objektifmu: ${score}/30 (Nilai: ${percent})`;
+                desc.textContent = "Sudah cukup baik, yuk cek pembahasan pada nomor yang masih keliru agar makin mantap.";
+            } else {
+                title.textContent = `💪 Terus Semangat! Skor Objektifmu: ${score}/30 (Nilai: ${percent})`;
+                desc.textContent = "Pelajari kembali rangkuman materi dan langkah penyelesaian di bawah ini ya!";
+            }
+
+            lucide.createIcons();
+            showToast(`Koreksi selesai! Skor objektif kamu: ${score} dari 30 soal.`);
+        }
+
+        function resetQuiz() {
+            userPgAnswers = {};
+            userJodohAnswers = {};
+            isSubmitted = false;
+            document.getElementById('result-banner').classList.add('hidden');
+            updateScoreLive();
+            renderPG();
+            renderJodoh();
+            renderUraian();
+            lucide.createIcons();
+            showToast("Semua jawaban latihan telah di-reset.");
+        }
+
+        function switchMainTab(tab) {
+            const tabs = ['rangkuman', 'soal', 'pembahasan'];
+            tabs.forEach(t => {
+                const view = document.getElementById(`view-${t}`);
+                const btn = document.getElementById(`btn-tab-${t}`);
+                if (t === tab) {
+                    view.classList.remove('hidden');
+                    btn.className = "flex-1 sm:flex-none flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all duration-200 bg-white text-sky-700 shadow-sm";
+                } else {
+                    view.classList.add('hidden');
+                    btn.className = "flex-1 sm:flex-none flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all duration-200 text-slate-600 hover:text-sky-700";
+                }
+            });
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function filterMateri(bab, btnEl) {
+            const cards = document.querySelectorAll('.materi-card');
+            document.querySelectorAll('.materi-filter-btn').forEach(b => {
+                b.classList.remove('bg-sky-600', 'text-white', 'shadow-sm');
+                b.classList.add('bg-sky-50', 'text-sky-800');
+            });
+            btnEl.classList.remove('bg-sky-50', 'text-sky-800');
+            btnEl.classList.add('bg-sky-600', 'text-white', 'shadow-sm');
+
+            cards.forEach(card => {
+                card.classList.toggle('hidden', bab !== 'all' && card.dataset.bab !== bab);
+            });
+        }
+
+        function filterSoal(type) {
+            document.querySelectorAll('.soal-filter-btn').forEach(b => {
+                b.classList.remove('bg-sky-600', 'text-white', 'shadow-sm');
+                b.classList.add('bg-sky-50', 'text-sky-900');
+            });
+            const activeBtn = document.getElementById(`f-soal-${type}`);
+            activeBtn.classList.remove('bg-sky-50', 'text-sky-900');
+            activeBtn.classList.add('bg-sky-600', 'text-white', 'shadow-sm');
+
+            document.getElementById('section-pg').classList.toggle('hidden', type !== 'all' && type !== 'pg');
+            document.getElementById('section-jodoh').classList.toggle('hidden', type !== 'all' && type !== 'jodoh');
+            document.getElementById('section-uraian').classList.toggle('hidden', type !== 'all' && type !== 'uraian');
+        }
+
+        // Timer Functions
+        function updateTimerUI() {
+            const mins = Math.floor(timeLeft / 60).toString().padStart(2, '0');
+            const secs = (timeLeft % 60).toString().padStart(2, '0');
+            document.getElementById('timer-display').textContent = `${mins}:${secs}`;
+        }
+
+        function toggleTimer() {
+            const btn = document.getElementById('btn-timer-toggle');
+            if (isTimerRunning) {
+                clearInterval(timerInterval);
+                isTimerRunning = false;
+                btn.textContent = "Lanjut";
+            } else {
+                isTimerRunning = true;
+                btn.textContent = "Jeda";
+                timerInterval = setInterval(() => {
+                    if (timeLeft > 0) {
+                        timeLeft--;
+                        updateTimerUI();
+                    } else {
+                        clearInterval(timerInterval);
+                        isTimerRunning = false;
+                        btn.textContent = "Habis";
+                        showToast("Waktu simulasi 90 menit telah habis! Silakan periksa jawabanmu.");
+                    }
+                }, 1000);
+            }
+        }
+
+        function resetTimer() {
+            clearInterval(timerInterval);
+            isTimerRunning = false;
+            timeLeft = 90 * 60;
+            updateTimerUI();
+            document.getElementById('btn-timer-toggle').textContent = "Mulai";
+        }
+
+        function showToast(msg) {
+            const box = document.getElementById('toast-box');
+            document.getElementById('toast-message').textContent = msg;
+            box.classList.remove('hidden');
+            setTimeout(() => {
+                box.classList.add('hidden');
+            }, 3500);
+        }
+
+        // Initialize on load
+        window.onload = function() {
+            renderPG();
+            renderJodoh();
+            renderUraian();
+            renderFullPembahasan();
+            lucide.createIcons();
+        };
+    </script>
+</body>
+</html>
